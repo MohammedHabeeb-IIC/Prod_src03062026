@@ -1,0 +1,48 @@
+.confirm-toast-wrapper {
+    background: rgba(255, 255, 255, 0) !important; /* Transparent background */
+    box-shadow: none !important;
+    width: auto !important;
+  }
+  
+  .confirm-toast-container {
+    background: white;
+    border-radius: 12px;
+    padding: 20px 25px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .confirm-toast-message {
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  
+  .confirm-toast-buttons {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .confirm-btn {
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    color: white;
+  }
+  
+  .confirm-btn.yes {
+    background-color: #28a745;
+  }
+  
+  .confirm-btn.no {
+    background-color: #dc3545;
+  }
+  
+  .confirm-btn:hover {
+    opacity: 0.85;
+  }
+  

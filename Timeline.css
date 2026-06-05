@@ -1,0 +1,46 @@
+.timeline {
+  display: flex;
+  flex-direction: row;
+  overflow-x: auto;
+  padding: 0rem 1rem;
+  white-space: nowrap;
+}
+
+.timeline-step {
+  position: relative;
+  text-align: center;
+  padding: 1rem;
+  flex: 1 0 200px;
+}
+
+.timeline-step::before {
+  content: '';
+  position: absolute;
+  top: 25px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #bf322b;
+  z-index: 1;
+}
+
+.timeline-dot {
+  width: 20px;
+  height: 20px;
+  background-color: #bf322b;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+}
+
+.timeline-step:first-child::before {
+  width: 50%;
+  left: 50%;
+}
+
+.timeline-step:last-child::before {
+  width: 50%;
+}
+
+.timeline-step:not(:first-child)::before {
+  left: 0;
+}

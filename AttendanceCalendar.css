@@ -1,0 +1,146 @@
+.tile-od {
+  background-color: #90EE90 !important; /* Light Green */
+  color: black !important;
+}
+
+.tile-sl {
+  background-color: #ADD8E6 !important; /* Light Blue */
+  color: black !important;
+}
+
+.tile-cl {
+  background-color: #FFDEAD !important; /* Navajo White */
+  color: black !important;
+}
+
+.tile-wo {
+  background-color: #FFD700 !important; /* Gold */
+  color: black !important;
+}
+
+.tile-holiday {
+  background-color: #87CEEB !important; /* Sky Blue */
+  color: black !important;
+}
+.tile-absent {
+  background-color: #8B0000 !important; /* Dark Red */
+  color: white !important;
+}
+
+.popover {
+  position: absolute;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  min-width: 200px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.175);
+  padding: 10px;
+  z-index: 1000;
+}
+
+.popover-title {
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popover-content {
+  padding-top: 5px;
+}
+
+.arrow {
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 5px solid #ccc;
+}
+.react-calendar__navigation {
+  margin-bottom: 0px !important;
+}
+
+.calendar-tile-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  
+}
+
+.circle {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.full-circle {
+  background-color: #0dcaf0; /* Blue for present/OD */
+}
+
+.absent {
+  background-color: #e85151; /* Red for absent */
+}
+
+.holiday {
+  background-color: #ffc107; /* Yellow for WO/HO */
+}
+
+.half-circle {
+  width: 7px;
+  height: 7px;
+  border: 2px solid #198754; /* Green border */
+  border-radius: 50%;        /* Makes it a circle */
+  background-color: transparent; /* Transparent inside */
+}
+
+
+
+.leave-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;  /* Vertically center */
+  text-align: center;
+  min-width: 72px;
+  height: 100%; /* Ensure it stretches to fill the parent height */
+}
+
+
+.calendar-wrapper {
+  flex-grow: 1;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.react-calendar {
+  width: 100% !important; /* Ensure the calendar does not overflow */
+  max-width: 100%;
+}
+
+.card-body {
+  overflow-x: hidden; /* Prevent scrollbars or overflow */
+}
+
+.legend-circle {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+.legend-circle.full-circle {
+  background-color: #e85151;
+}
+
+.legend-circle.half-circle {
+  
+  border: 1px solid #e85151;   
+  border-radius: 50%;        /* Makes it a circle */
+  background-color: transparent;
+}

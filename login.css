@@ -1,0 +1,61 @@
+
+   .bg-image {
+         background-image: url('/public/banner.jpg');
+         background-size: cover;
+         background-position: center;
+         background-repeat: no-repeat;
+         height: calc(100vh - 83px)
+   }
+.a_color {
+    color: #fff;
+	text-decoration:none;
+}
+.login_bg{
+    background: none !important;
+    margin-bottom: 70px;
+  border:2px solid #a9a6a6;
+  
+}
+.login_box{
+    width:280px;
+    margin-left:80%;
+    margin-top:8%;
+}
+
+@media only screen and (min-width: 993px) and (max-width: 1199px) {
+  .login_box {
+    margin-left: 75% !important;
+  }
+}
+
+/* 
+.bg-image {
+    background-image: url('/public/HRHome.jpg');
+    background-size: cover;
+
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.a_color_hr {
+    color:#000;
+    text-decoration: none;
+}
+a.login_footer {
+    color: #fff;
+    text-decoration: none;
+}
+a.login_footer:hover{
+    text-decoration: underline;
+}
+.login_bg{
+    background: none !important;
+    margin-bottom: 70px;
+  border:2px solid #a9a6a6;
+  
+}
+.login_box{
+    width:300px;
+    margin-left:74%;
+} */

@@ -1,0 +1,64 @@
+  .list-type {
+         padding: 3% 0% 0;
+         list-style: none;
+         min-height: 180px;
+         }
+         .hvr-float-shadow {
+         display: inline-block;
+         vertical-align: middle;
+         -webkit-transform: translateZ(0);
+         transform: translateZ(0);
+         box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+         -webkit-backface-visibility: hidden;
+         backface-visibility: hidden;
+         -moz-osx-font-smoothing: grayscale;
+         position: relative;
+         -webkit-transition-duration: .3s;
+         transition-duration: .3s;
+         -webkit-transition-property: transform;
+         transition-property: transform;
+         }
+         .list-type h2 {
+         margin: 2px 0 5px 0;
+         color: #333;
+         font-size: 16px;
+         }
+         .Stp_content {
+         margin: 0;
+         padding: 0;
+         }
+         .Stp_content li {
+         border-right: 1px solid #ccc;
+         display: inline-block;
+         }
+         .list-type li {
+         list-style: none;
+         }
+         .list-type h2 a {
+         color: #666;
+         font-weight: 700;
+         }
+         .Stp_content li a {
+         color: #666;
+         margin: 0 5px 0 0;
+		 text-decoration: none;
+         }
+         .list-type h2 a:hover {
+         color: #f0575e;
+         text-decoration: underline;
+         }
+         .Stp_content li a:hover {
+         color: #f0575e;
+         text-decoration: underline;
+         }
+         .Stp_content li:last-child {
+         border-right: 0px solid #ccc;
+         }
+		 .icon-size{
+		 font-size: 60px;
+		 color: black;
+		 Position:relative;
+		 bottom:16px;
+		 }
+		  .icon-size:hover{
+		  color:red;}

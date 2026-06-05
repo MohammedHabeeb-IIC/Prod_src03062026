@@ -1,0 +1,28 @@
+.custom-navbar {
+    background-image: linear-gradient(to top, #00c6fb 0%, #005bea 100%);
+}
+
+.custom-navbar .nav-link {
+    color: white !important;
+}
+
+.custom-navbar .nav-link:hover {
+    color: yellow !important;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo_size {
+    width: 180px;
+    height: 50px;
+}
+
+.fa-bell {
+    font-size: 24px;
+    color: white !important;
+}

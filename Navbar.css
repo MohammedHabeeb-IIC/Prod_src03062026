@@ -1,0 +1,38 @@
+.custom-navbar {
+    background-image:linear-gradient(to top, rgb(191, 50, 43), rgb(191, 50, 43));
+}
+
+.custom-navbar .nav-link {
+    color: white !important;
+}
+
+.custom-navbar .nav-link:hover {
+    color: white !important;
+}
+.dropdown-item.active, .dropdown-item:active {
+    background-image:linear-gradient(to top, rgb(191, 50, 43), rgb(191, 50, 43)) !important;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.navbar{
+    padding: 0px !important;
+}
+
+
+.fa-bell {
+    font-size: 24px;
+    color: white !important;
+}
+.fixed-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 59px;
+      z-index: 1030;
+}

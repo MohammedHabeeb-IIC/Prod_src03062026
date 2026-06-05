@@ -1,0 +1,13 @@
+body {
+  background-color: #f0f8ff;
+}
+
+.form-container {
+  max-width: 1200px;
+  /* margin: 25px auto; */
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+

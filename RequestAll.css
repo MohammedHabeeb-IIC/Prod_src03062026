@@ -1,0 +1,6 @@
+.custom-popup {
+    left: 70% !important;    
+    top: 177px !important;
+    height:437px;
+    overflow-y: scroll;
+}

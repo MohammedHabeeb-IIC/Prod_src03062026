@@ -1,0 +1,22 @@
+.search-container {
+    position: relative;
+  }
+  
+  .search-box {
+  width: 0;
+  overflow: hidden;
+  transition: width 0.4s ease;
+}
+
+.search-box.open {
+  width: 200px;
+  margin-right: 10px;
+}
+
+  
+  .search-box input {
+    width: 100%;
+    padding: 4px 8px;
+    font-size: 14px;
+  }
+  

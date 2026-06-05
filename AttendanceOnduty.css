@@ -1,0 +1,63 @@
+/*body {
+    background-color: #f0f8ff;
+    }
+    .form-container {
+    max-width:1200px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    }
+    .timeline {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 0;
+    }
+    .timeline::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background-color: #dee2e6;
+    z-index: 1;
+    }
+    .timeline-step {
+    position: relative;
+    text-align: center;
+    z-index: 2;
+    }
+    .timeline-step .circle {
+    width: 40px;
+    height: 40px;
+    margin: 0 auto;
+    background-color: #6c757d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 18px;
+    }
+    .timeline-step.active .circle {
+    background-color: #0d6efd;
+    }
+    .timeline-step.completed .circle {
+    background-color: #198754;
+    }
+    .timeline-step .label {
+    margin-top: 10px;
+    }
+    td.popup_hover {
+    color:blue;
+    text-decoration:underline;
+    cursor: default;
+    }*/

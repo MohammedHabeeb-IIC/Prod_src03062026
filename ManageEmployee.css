@@ -1,0 +1,59 @@
+
+         
+         .form-container {
+         max-width:1200px;
+         /* margin: 90px auto; */
+         background: #ffffff;
+         padding: 30px;
+         border-radius: 10px;
+         box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+         }
+         .container-fluid-new {
+            max-width: 1800px;
+            margin: 15px;           
+            /* margin: 90px auto; */
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            }
+         .form-container_tab{
+         max-width:1200px;
+         padding: 20px;
+         border-radius: 10px;
+         box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+         }
+         .form-container_tab_inner{
+         max-width:1200px;
+         margin: 20px auto;
+         background: #ffffff;
+         padding: 30px;
+         border-radius: 10px;
+         box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+         }
+         .btn-primary {
+         background-color: #007bff;
+         border-color: #007bff;
+         }
+         .nav_a{
+         color:red;
+         }
+         .nav_a:hover{
+         color:red;
+         text-decoration:underline;
+         }
+         .btn_color {
+         background-color :
+         #e85151 !important;
+         border-color :
+         #e85151 !important;
+         color :
+         #fff !important;
+         }
+         .nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active {
+         color: #e85151;
+         }
+		 .text_color {
+ color :
+#e85151 !important;
+         }
